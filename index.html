@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="title-container">
+        <h1 class="thunder-text">Budgetly</h1>
+      </div>
+      <div class="input-section">
+        <input type="text" placeholder="Item Name" id="item-name" />
+        <input type="number" placeholder="Cost ($)" id="item-cost" />
+        <button id="add-btn" onclick="addItem()">Add Item</button>
+      </div>
+      <input
+        type="text"
+        placeholder="🔍 Search items..."
+        oninput="searchItems()"
+        id="search-bar"
+      />
+      <div id="display-area"></div>
+      <h2 id="total-cost">Total: $0</h2>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
